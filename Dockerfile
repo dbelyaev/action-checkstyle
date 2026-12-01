@@ -16,11 +16,11 @@
 FROM eclipse-temurin:25.0.5.1_2-jre-alpine@sha256:69c2a26e9894016e274c880fa542956d005b3755f84db765145185e87405bd89
 
 ENV REVIEWDOG_VERSION=v0.21.3
-ENV CHECKSTYLE_VERSION=14.4.0
+ENV CHECKSTYLE_VERSION=14.5.0
 # sha256 of checkstyle-${CHECKSTYLE_VERSION}-all.jar.
 # Kept in step with CHECKSTYLE_VERSION by scripts/update-checkstyle-checksum.sh,
 # which the depup workflow runs when it bumps the version.
-ENV CHECKSTYLE_SHA256=c0a521e54eabd1ece4ff7bd84cf231b012615745ed3aa4fb27ab0ca73097250c
+ENV CHECKSTYLE_SHA256=7c0244e749b5265b0ee0c5af17b9eedfe89cb67224b7b25403953d0fa98f2b01
 
 SHELL ["/bin/ash", "-eo", "pipefail", "-c"]
 
