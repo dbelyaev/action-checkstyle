@@ -440,9 +440,21 @@ By default (`none`), reviewdog exits with code `0` even when violations exist. S
 
 #### `reviewdog_flags`
 
-Additional reviewdog flags.
+Additional flags appended to the reviewdog command line, for options that have no dedicated input. See the [reviewdog documentation](https://github.com/reviewdog/reviewdog) for the available flags.
+
+Separate several flags with spaces. The value is split on whitespace only: quotes are not interpreted and wildcards (`*`, `?`) are not expanded, so a flag value cannot contain spaces.
+
+> **Note:** These flags come after the ones the action sets from `reporter`, `level`, `filter_mode` and `fail_level`, so repeating one of those flags here overrides the input. Prefer the dedicated inputs.
 
 **Default:** `''`
+
+**Example:**
+
+```yaml
+with:
+  github_token: ${{ secrets.GITHUB_TOKEN }}
+  reviewdog_flags: -tee # also print the raw Checkstyle report to the job log
+```
 
 ## Contributing
 
