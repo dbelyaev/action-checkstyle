@@ -109,7 +109,7 @@ When using GitHub Actions, you can pin to a specific version in two ways:
 ```
 
 ```yaml
-- uses: dbelyaev/action-checkstyle@v4.4.1 # pin to specific version tag
+- uses: dbelyaev/action-checkstyle@v4.7.1 # pin to specific version tag
 ```
 
 - **Pros**: Convenient, automatically receives updates
@@ -118,7 +118,7 @@ When using GitHub Actions, you can pin to a specific version in two ways:
 #### Pinning by Commit SHA
 
 ```yaml
-- uses: dbelyaev/action-checkstyle@53cc62a6210f59d6424ef3cc9a34091ad497af29 # v4.0.0
+- uses: dbelyaev/action-checkstyle@29033e5cb5374c366d720732c5a7ff81203f022d # v4.7.1
 ```
 
 - **Pros**: Maximum security, guarantees the exact same code runs every time
