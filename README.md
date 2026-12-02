@@ -81,12 +81,13 @@ Checkstyle violations appear as inline comments on your pull request, making it 
 
 ## Usage
 
+[Quick Start](#quick-start) relies on the defaults. The workflow below instead posts inline PR review comments, as in the screenshot above, and reports violations as warnings:
+
 ```yaml
-name: reviewdog
+name: checkstyle
 on: [pull_request]
 jobs:
   checkstyle:
-    name: runner / checkstyle
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
