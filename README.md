@@ -15,6 +15,7 @@ Powered by [reviewdog](https://github.com/reviewdog/reviewdog), this action repo
 - **Flexible reporting** — report as check annotations (`github-pr-check`, `github-check`) or PR review comments (`github-pr-review`)
 - **Version control** — pin to any Checkstyle version for reproducible builds
 - **Custom rules** — bring your own Checkstyle configuration files
+- **Custom checks** — add your own or third-party check JARs with `checkstyle_classpath`
 - **Smart filtering** — review only changed lines or entire files
 - **Native GitHub integration** — status checks and annotations
 
