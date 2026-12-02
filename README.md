@@ -86,9 +86,13 @@ Checkstyle violations appear as inline comments on your pull request, making it 
 ```yaml
 name: checkstyle
 on: [pull_request]
+permissions: {}
 jobs:
   checkstyle:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
     steps:
       - uses: actions/checkout@v7
       - uses: dbelyaev/action-checkstyle@v4
