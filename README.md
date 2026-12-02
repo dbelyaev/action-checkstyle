@@ -25,9 +25,13 @@ Add this workflow to your repository at `.github/workflows/checkstyle.yml`:
 ```yaml
 name: checkstyle
 on: [pull_request]
+permissions: {}
 jobs:
   checkstyle:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      checks: write
     steps:
       - uses: actions/checkout@v7
       - uses: dbelyaev/action-checkstyle@v4
@@ -36,6 +40,8 @@ jobs:
 ```
 
 That's it! The action will now analyze Java files in every pull request using Google's coding conventions.
+
+The `permissions` block grants only what the default reporter needs. See [Required Permissions](#required-permissions) for the other reporters.
 
 ## Table of Contents
 
